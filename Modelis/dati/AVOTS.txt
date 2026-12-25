@@ -1,0 +1,8 @@
+Vito, S. (2008). Air Quality [Dataset]. UCI Machine Learning Repository.
+https://doi.org/10.24432/C59K5F
+https://archive.ics.uci.edu/dataset/360/air+quality
+Lejupielāde 25.12.2026. no https://archive.ics.uci.edu/static/public/360/air+quality.zip
+AirQualityUCI.csv ir izpakots bez izmaiņām. Failā tirs.csv atlasītas kolonnas, izņemtas nepilnās rindas un pārveidots laika formāts.
+UCI licences sadaļā norādīta CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Aprakstā autori arī norāda izmantošanu tikai pētniecībai. Šis ir nekomerciāls mācību pētījums.
+Saistītais pētījums: De Vito et al. (2008). On field calibration of an electronic nose for benzene estimation in an urban pollution monitoring scenario. Sensors and Actuators B: Chemical, 129(2).
